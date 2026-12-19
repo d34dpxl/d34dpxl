@@ -1,17 +1,27 @@
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=d34dpxl"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=d34dpxl&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=d34dpxl&mode=dark&v=2026-11-11" width="100%" alt="d34dpxl's repositories as a metro map, one line per language" />
+</picture></a>
 
-## Tech Stack 
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=d34dpxl&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=d34dpxl&mode=dark&v=2026-11-11" width="100%" alt="About d34dpxl: Open-source maintainer" />
+</picture>
 
-<img src="https://skillicons.dev/icons?i=c,python,django,react,postgres,linux,git,github,vscode&theme=dark" alt="Tech stack icons" />
+<a href="https://github.com/d34dpxl/forge"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=d34dpxl&i=0&r=forge&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=d34dpxl&i=0&r=forge&mode=dark&v=2026-11-11" width="49%" alt="forge: Forge" /></picture></a> <a href="https://github.com/d34dpxl/Auto-Backup-Watch"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=d34dpxl&i=1&r=Auto-Backup-Watch&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=d34dpxl&i=1&r=Auto-Backup-Watch&mode=dark&v=2026-11-11" width="49%" alt="Auto-Backup-Watch: " /></picture></a>
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=d34dpxl&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=d34dpxl&mode=dark&v=2026-11-11" width="100%" alt="Languages: JavaScript, Blade, C, PHP, CSS, Java" />
+</picture>
 
-| Area | Tools |
-| :--- | :--- |
-| **Languages** | ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| **Backend** | ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) |
-| **Tools & OS** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=d34dpxl&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=d34dpxl&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
----
+<a href="https://github.com/d34dpxl">GitHub</a>
+
+<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=d34dpxl">GitSkins</a></sub>
